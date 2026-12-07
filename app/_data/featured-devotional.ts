@@ -1,19 +1,19 @@
 // Both the homepage and devotional page read this record.
 // Update this record with the hosted video URL and devotional details for the next feature.
-const titleLead = "It Starts";
-const titleAccent = "With God";
+const titleLead = "God Put";
+const titleAccent = "His Name On It";
 
 export const featuredDevotional = {
   title: `${titleLead} ${titleAccent}`,
   titleLead,
   titleAccent,
-  week: 19,
+  week: 20,
   day: 1,
-  theme: "In the Beginning… God",
-  subtitle: "— Returning to the Heart of Worship.",
-  videoUrl: "https://o3hectmev11nr3rl.public.blob.vercel-storage.com/church-uploads/dlLy_LAJAmQAVty62vxu__7K5jUxI5tP/31101-GRokT74GHzgpJRD8hM6af4J897MvJ8.mp4",
-  scriptureFocus: "Genesis 1:1 · Colossians 1:16–17 · NLT",
-  challenge: "Choose one decision you have been refusing to surrender to God. Bring it before Him in prayer, measure it against His Word, and take one clear step of obedience today.",
-  preview: "You don’t have to control tomorrow to obey Jesus today. Return to the heart of worship by surrendering your plans and letting His Word guide your decisions.",
-  summary: "Genesis begins with God, and Colossians reminds us that everything was created through Christ and for Christ. True worship reaches into our everyday decisions as we surrender control and submit our plans to His Word. Have we been asking Jesus to serve our priorities while refusing to surrender to His? Through His death and resurrection, Jesus offers forgiveness and new life to everyone who trusts in Him. His grace gives us hope to repent and take the next step of obedience today.",
+  theme: "The King Is Coming Again",
+  subtitle: "— HOPE: God Keeps His Promises.",
+  videoUrl: "https://o3hectmev11nr3rl.public.blob.vercel-storage.com/church-uploads/hy28zXBKxvMop80o2KRqY9vA_GMsfldm/32192-XFbwJDVaVF1VHohQOYJq1MxbIrcK0u.mp4",
+  scriptureFocus: "Isaiah 9:6–7 · Hebrews 6:17–19 · NLT",
+  challenge: "Read Hebrews 6:17–19. Then take one step of obedience you have been postponing, trusting God’s character with the outcome.",
+  preview: "People can disappoint us. Plans can fall apart. But God’s character remains faithful. Anchor your hope in Jesus and take the next step of obedience.",
+  summary: "Isaiah points us to the promised King, and Hebrews reminds us that it is impossible for God to lie. Biblical hope rests in God’s character, not in our changing feelings or preferred outcomes. Jesus came, carried our sins to the cross, and rose again. Through Him we receive forgiveness and new life. Bring Him your doubts, surrender control, and trust what He has actually promised. An anchor does not make the waves disappear; it holds when the waves arrive. Our hope is anchored in Jesus.",
 } as const;
