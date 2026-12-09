@@ -146,7 +146,7 @@ const copy = {
     weekIntro: "Reunirnos, estudiar, orar y servir nos ofrece oportunidades constantes para crecer juntos. Sigue a Jesús también en tu vida diaria: en casa, en el trabajo y en tus relaciones.",
     week: [
       { day: "Domingo", time: "4:30–6:00 PM", title: "Adoración y Palabra", text: "Reúnete para adorar, recibir predicación bíblica, orar y conectarte con la familia de la iglesia.", action: "Planifica tu visita", href: "/plan-your-visit" },
-      { day: "Martes", time: "7:00–8:00 PM", title: "Servicio a la comunidad", text: "Acompaña a la iglesia a servir a nuestros vecinos de Worcester. Contáctanos para coordinar el lugar de encuentro y cómo ayudar.", action: "Pregunta cómo participar", href: "/contact-us" },
+      { day: "Martes", time: "6:00–7:00 PM", title: "Servicio a la comunidad", text: "Acompaña a la iglesia a servir a nuestros vecinos de Worcester. Contáctanos para coordinar el lugar de encuentro y cómo ayudar.", action: "Pregunta cómo participar", href: "/contact-us" },
       { day: "Miércoles", time: "7:00–8:00 PM", title: "Unashamed Disciples", text: "Trae tu Biblia y tus preguntas. Estudia, comprende, conversa y aplica las Escrituras con nosotros.", action: "Pregunta por el estudio", href: "/contact-us" },
     ],
     address: "Culto dominical y estudio bíblico del miércoles · 1048 Main St, Worcester, MA 01603",
