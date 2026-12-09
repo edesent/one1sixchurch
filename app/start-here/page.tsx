@@ -13,7 +13,7 @@ const steps = [
   { title:"Groups", copy:"Find community, discipleship, and people who will walk with you.", href:"mailto:info@one1sixchurch.org?subject=ONE1SIX%20Groups", icon:Users },
   { title:"Membership", copy:"Begin the bilingual membership process and schedule your pastoral conversation.", href:"/membership", icon:Church },
   { title:"Give", copy:"Give securely through Tithe.ly or use Text Giving to support the mission of ONE1SIX.", href:"https://give.tithe.ly/?formId=70a68a4d-2f9e-40fd-a859-672fa486a22f", icon:CircleDollarSign, external:true },
-  { title:"Outreach", copy:"Join Outreach Night every Tuesday from 7:00 PM to 8:00 PM.", href:"/meals-of-love", icon:HandHeart },
+  { title:"Outreach", copy:"Join Outreach Night every Tuesday from 6:00 PM to 7:00 PM.", href:"/meals-of-love", icon:HandHeart },
   { title:"Watch + Listen", copy:"Watch sermons, devotionals, worship moments, and ministry content.", href:"https://youtube.com/@one1sixchurch", icon:PlayCircle, external:true },
 ];
 
