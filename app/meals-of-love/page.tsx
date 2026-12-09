@@ -138,6 +138,38 @@ export default function MealsOfLovePage() {
           </div>
         </section>
 
+        <section className="mol-shelter" id="winter-shelter" aria-labelledby="winter-shelter-heading">
+          <div className="mol-section-shell mol-shelter-layout">
+            <div>
+              <p className="mol-section-label">WORCESTER, MA · WINTER SHELTER</p>
+              <h2 id="winter-shelter-heading">
+                Need shelter tonight?
+                <span lang="es">¿Necesitas refugio esta noche?</span>
+              </h2>
+              <p>
+                Call first to check for space and ask where to go.<br />
+                <span lang="es">Llama primero para confirmar si hay cupo y preguntar adónde ir.</span>
+              </p>
+              <ul className="mol-shelter-numbers">
+                <li><a href="tel:+15087570103"><span>Individuals / <span lang="es">Personas</span></span><strong>508-757-0103</strong></a></li>
+                <li><a href="tel:+18665840653"><span>Families / <span lang="es">Familias</span></span><strong>1-866-584-0653</strong></a></li>
+                <li><a href="tel:211"><span>Local resources / <span lang="es">Recursos locales</span></span><strong>211</strong></a></li>
+              </ul>
+              <a className="mol-shelter-source" href="https://www.worcesterma.gov/homeless-services">
+                Worcester shelter information <ArrowRight size={16} aria-hidden="true" />
+              </a>
+            </div>
+            <Image
+              className="mol-shelter-art"
+              src="/one1six-worcester-winter-shelter.png"
+              alt="Bilingual ONE1SIX Church shelter flyer with the same referral numbers listed here."
+              width={1254}
+              height={1254}
+              sizes="(max-width: 740px) 94vw, 540px"
+            />
+          </div>
+        </section>
+
         <section className="mol-progress-section" id="progress">
           <div className="mol-section-shell">
             <div className="mol-progress-heading">
