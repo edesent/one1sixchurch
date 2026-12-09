@@ -64,7 +64,7 @@ const copy = {
     weekIntro: "Gathering, studying, praying, and serving give us regular opportunities to grow together. Follow Jesus in your everyday life, too: at home, at work, and in your relationships.",
     week: [
       { day: "Sunday", time: "4:30–6:00 PM", title: "Worship & the Word", text: "Gather for worship, biblical preaching, prayer, and connection with the church family.", action: "Plan a visit", href: "/plan-your-visit" },
-      { day: "Tuesday", time: "7:00–8:00 PM", title: "Outreach Night", text: "Join the church in serving our Worcester neighbors. Contact us to coordinate where to meet and how to help.", action: "Connect about outreach", href: "/contact-us" },
+      { day: "Tuesday", time: "6:00–7:00 PM", title: "Outreach Night", text: "Join the church in serving our Worcester neighbors. Contact us to coordinate where to meet and how to help.", action: "Connect about outreach", href: "/contact-us" },
       { day: "Wednesday", time: "7:00–8:00 PM", title: "Unashamed Disciples", text: "Bring your Bible and your questions. Study, understand, discuss, and apply Scripture with us.", action: "Ask about Bible study", href: "/contact-us" },
     ],
     address: "Sunday worship & Wednesday Bible study · 1048 Main St, Worcester, MA 01603",
