@@ -45,8 +45,8 @@ export default function Home() {
         <section className={styles.hero}>
           <Image
             className={styles.heroImage}
-            src="/homepage-worship-original-v8.jpg"
-            alt="ONE1SIX Church worship gathering in Worcester"
+            src="/homepage-cross-worship.png"
+            alt=""
             fill
             loading="eager"
             fetchPriority="high"
