@@ -93,6 +93,7 @@ export default function MealsOfLovePage() {
                   We are taking the love of Christ beyond the walls of the church—bringing meals,
                   water, practical help, prayer, and hope to people in our community.
                 </p>
+                <a className="mol-shelter-jump" href="#winter-shelter">Need shelter? / <span lang="es">¿Necesitas refugio?</span></a>
                 <div className="mol-scripture">
                   <span>“</span>
                   <p>
