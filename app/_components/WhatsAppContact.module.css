@@ -51,3 +51,7 @@
 :global(body:has(.menu-overlay.is-open)) .contact {
   visibility: hidden;
 }
+
+:global(body:has([data-tap-page])) .contact {
+  display: none;
+}
