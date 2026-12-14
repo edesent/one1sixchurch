@@ -117,7 +117,7 @@ export default async function TapPage({
       <div className={styles.shell}>
         <header className={styles.header}>
           <Link className={styles.logo} href="/" aria-label="ONE1SIX Church home">
-            <Image src="/one1six-official-logo.webp" alt="ONE1SIX Church" width={560} height={220} priority />
+            <Image src="/one1six-official-logo-black-transparent.png" alt="ONE1SIX Church" width={1253} height={577} priority />
           </Link>
           <nav className={styles.language} aria-label={language === "es" ? "Idioma" : "Language"}>
             <Link className={language === "en" ? styles.activeLanguage : ""} href="/tap?lang=en" lang="en" aria-current={language === "en" ? "page" : undefined}>EN</Link>
