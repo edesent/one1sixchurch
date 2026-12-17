@@ -1,19 +1,19 @@
 // Both the homepage and devotional page read this record.
 // Update this record with the hosted video URL and devotional details for the next feature.
-const titleLead = "Still Shaking.";
-const titleAccent = "Still His.";
+const titleLead = "Come Out of";
+const titleAccent = "Hiding";
 
 export const featuredDevotional = {
   title: `${titleLead} ${titleAccent}`,
   titleLead,
   titleAccent,
   week: 21,
-  day: 3,
+  day: 4,
   theme: "The King Is Coming Again",
   subtitle: "— PEACE: Jesus Brings Us Peace With God.",
-  videoUrl: "https://o3hectmev11nr3rl.public.blob.vercel-storage.com/church-uploads/Ad_ZDfa8OYDqhqKiYtIpNMBUw1iqTixF/34239-7MMG9UfuiZtHXdOvJ1ohtaNXGy6ysh.mp4",
-  scriptureFocus: "Romans 5:1–5 · Philippians 4:6–7 · NLT",
-  challenge: "Read Philippians 4:6–7. Write down one specific worry and pray about it by name. Tell a trusted person if you need support.",
-  preview: "You can belong to Jesus and still have a hard night. Bring your worries to the Father who has welcomed you through His Son. Still shaking. Still His.",
-  summary: "Romans 5 teaches that through faith in Jesus Christ we have peace with God, even while we face trouble. Philippians 4 invites us to bring our needs to God in prayer. Anxiety or grief does not mean Christ has turned away from us. His death and resurrection have brought believers near to the Father. Name the concern you are carrying, pray honestly, seek support when you need it, and take the next faithful step in Christ.",
+  videoUrl: "https://o3hectmev11nr3rl.public.blob.vercel-storage.com/church-uploads/ucWZ4fSwBfVkCHuaisThudYqEpgTR2Uf/34410-tRabF7MTas28uIFzoO2LIJXTfx2TRn.mp4",
+  scriptureFocus: "Genesis 3:8–10 · 1 John 1:9 · NLT",
+  challenge: "Name one sin you have been avoiding. Confess it to God today, then take one concrete step of repentance. If you have hurt someone, begin making it right where you can.",
+  preview: "Adam and Eve hid after they sinned. We still know how to hide. Jesus calls us to tell the truth, turn from sin, and come near through His grace.",
+  summary: "In Genesis 3, Adam and Eve hid from God after sin entered their lives. We also hide behind excuses or an outward appearance that everything is fine. First John 1:9 calls believers to confess their sins and assures them of God's faithfulness to forgive and cleanse. Jesus died and rose again to bring sinners near. Confess what you have been covering, turn from sin, seek reconciliation where you have caused harm, and walk in the light through Christ.",
 } as const;
